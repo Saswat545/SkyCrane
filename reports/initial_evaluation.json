@@ -1,0 +1,556 @@
+{
+  "baseline": {
+    "attempts": 27,
+    "successes": 27,
+    "success_rate": 1.0,
+    "episodes": [
+      {
+        "seed": 101,
+        "speed": 0.0,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07738112698568196,
+        "max_swing_radians": 0.09457802028963809,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.0,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07580977226182166,
+        "max_swing_radians": 0.029229529267907048,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.0,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.06775401463078067,
+        "max_swing_radians": 0.04176310378255597,
+        "steps": 388
+      },
+      {
+        "seed": 101,
+        "speed": 0.0,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07770399186950269,
+        "max_swing_radians": 0.0702843325078991,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.0,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.06748423238729298,
+        "max_swing_radians": 0.0529787553922807,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.0,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07790223048891297,
+        "max_swing_radians": 0.05035267357764101,
+        "steps": 388
+      },
+      {
+        "seed": 101,
+        "speed": 0.0,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.06775604156619985,
+        "max_swing_radians": 0.04690942897687622,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.0,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07779762491669255,
+        "max_swing_radians": 0.0776257184316152,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.0,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07745438812773824,
+        "max_swing_radians": 0.0677823065261322,
+        "steps": 388
+      },
+      {
+        "seed": 101,
+        "speed": 0.1,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.086009398974671,
+        "max_swing_radians": 0.10033329882088733,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.1,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08094127152831053,
+        "max_swing_radians": 0.03223528330845573,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.1,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.0777804468381468,
+        "max_swing_radians": 0.04171859096990856,
+        "steps": 388
+      },
+      {
+        "seed": 101,
+        "speed": 0.1,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08548470220667904,
+        "max_swing_radians": 0.07602652227311756,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.1,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07412986387898524,
+        "max_swing_radians": 0.052750391585679506,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.1,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07953355625017731,
+        "max_swing_radians": 0.047752918729348566,
+        "steps": 388
+      },
+      {
+        "seed": 101,
+        "speed": 0.1,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08136495377576314,
+        "max_swing_radians": 0.052509460578568486,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.1,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08071651630349651,
+        "max_swing_radians": 0.0738853134751979,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.1,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08116333133219972,
+        "max_swing_radians": 0.06412724197915037,
+        "steps": 388
+      },
+      {
+        "seed": 101,
+        "speed": 0.2,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.11111464237070683,
+        "max_swing_radians": 0.10676482409748399,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.2,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08805650108427258,
+        "max_swing_radians": 0.041047871512286456,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.2,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.09051535646529099,
+        "max_swing_radians": 0.042526673101343664,
+        "steps": 388
+      },
+      {
+        "seed": 101,
+        "speed": 0.2,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.0968563224938562,
+        "max_swing_radians": 0.08269446972012148,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.2,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08930914586685902,
+        "max_swing_radians": 0.06086513874736328,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.2,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.0876441389788805,
+        "max_swing_radians": 0.05346027374740805,
+        "steps": 388
+      },
+      {
+        "seed": 101,
+        "speed": 0.2,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.09338378479424074,
+        "max_swing_radians": 0.0595021518687944,
+        "steps": 388
+      },
+      {
+        "seed": 102,
+        "speed": 0.2,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08564005418612194,
+        "max_swing_radians": 0.08169611567470182,
+        "steps": 388
+      },
+      {
+        "seed": 103,
+        "speed": 0.2,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08710248926056251,
+        "max_swing_radians": 0.07084196719568166,
+        "steps": 388
+      }
+    ]
+  },
+  "trained": {
+    "attempts": 27,
+    "successes": 27,
+    "success_rate": 1.0,
+    "episodes": [
+      {
+        "seed": 101,
+        "speed": 0.0,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.09034839780939866,
+        "max_swing_radians": 0.08656997107516258,
+        "steps": 379
+      },
+      {
+        "seed": 102,
+        "speed": 0.0,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.06385739935135933,
+        "max_swing_radians": 0.03482166817048967,
+        "steps": 379
+      },
+      {
+        "seed": 103,
+        "speed": 0.0,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08694328523986065,
+        "max_swing_radians": 0.04904652901831769,
+        "steps": 379
+      },
+      {
+        "seed": 101,
+        "speed": 0.0,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08697741669862688,
+        "max_swing_radians": 0.062477272345126775,
+        "steps": 380
+      },
+      {
+        "seed": 102,
+        "speed": 0.0,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.06239251365796055,
+        "max_swing_radians": 0.060327752982780966,
+        "steps": 380
+      },
+      {
+        "seed": 103,
+        "speed": 0.0,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.09886924107740146,
+        "max_swing_radians": 0.060467113502339395,
+        "steps": 379
+      },
+      {
+        "seed": 101,
+        "speed": 0.0,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08572389152679649,
+        "max_swing_radians": 0.040494057186989514,
+        "steps": 380
+      },
+      {
+        "seed": 102,
+        "speed": 0.0,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08599504935522014,
+        "max_swing_radians": 0.0858696501616201,
+        "steps": 380
+      },
+      {
+        "seed": 103,
+        "speed": 0.0,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.09850963026263336,
+        "max_swing_radians": 0.07882260045777674,
+        "steps": 380
+      },
+      {
+        "seed": 101,
+        "speed": 0.1,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.12136406251066854,
+        "max_swing_radians": 0.09232190996525384,
+        "steps": 375
+      },
+      {
+        "seed": 102,
+        "speed": 0.1,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.10950034438244471,
+        "max_swing_radians": 0.037973862637029614,
+        "steps": 375
+      },
+      {
+        "seed": 103,
+        "speed": 0.1,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.11452709574722307,
+        "max_swing_radians": 0.04811909870659141,
+        "steps": 375
+      },
+      {
+        "seed": 101,
+        "speed": 0.1,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.09253025404739147,
+        "max_swing_radians": 0.06810883227998017,
+        "steps": 375
+      },
+      {
+        "seed": 102,
+        "speed": 0.1,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07628721902187435,
+        "max_swing_radians": 0.059943649860786305,
+        "steps": 375
+      },
+      {
+        "seed": 103,
+        "speed": 0.1,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.08329438198744978,
+        "max_swing_radians": 0.05734817238578046,
+        "steps": 375
+      },
+      {
+        "seed": 101,
+        "speed": 0.1,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.10795845329293902,
+        "max_swing_radians": 0.045618399233276194,
+        "steps": 376
+      },
+      {
+        "seed": 102,
+        "speed": 0.1,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.07516016064668848,
+        "max_swing_radians": 0.08202375758082292,
+        "steps": 376
+      },
+      {
+        "seed": 103,
+        "speed": 0.1,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.10099695841349497,
+        "max_swing_radians": 0.07469101432260293,
+        "steps": 376
+      },
+      {
+        "seed": 101,
+        "speed": 0.2,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.13116318528952478,
+        "max_swing_radians": 0.09878478868483836,
+        "steps": 372
+      },
+      {
+        "seed": 102,
+        "speed": 0.2,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.12429463516067375,
+        "max_swing_radians": 0.04702105870990905,
+        "steps": 372
+      },
+      {
+        "seed": 103,
+        "speed": 0.2,
+        "wind": -0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.11925050463799161,
+        "max_swing_radians": 0.048221645007731045,
+        "steps": 372
+      },
+      {
+        "seed": 101,
+        "speed": 0.2,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.13015411850039676,
+        "max_swing_radians": 0.0747686694716006,
+        "steps": 372
+      },
+      {
+        "seed": 102,
+        "speed": 0.2,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.12050968119689365,
+        "max_swing_radians": 0.06822777661700555,
+        "steps": 372
+      },
+      {
+        "seed": 103,
+        "speed": 0.2,
+        "wind": 0.0,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.12511156821195735,
+        "max_swing_radians": 0.06287281978561511,
+        "steps": 372
+      },
+      {
+        "seed": 101,
+        "speed": 0.2,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.1351931678994184,
+        "max_swing_radians": 0.05228221632960898,
+        "steps": 373
+      },
+      {
+        "seed": 102,
+        "speed": 0.2,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.11547315370728307,
+        "max_swing_radians": 0.08998968821358913,
+        "steps": 373
+      },
+      {
+        "seed": 103,
+        "speed": 0.2,
+        "wind": 0.3,
+        "success": true,
+        "released": true,
+        "impact_speed": 0.12019946687469303,
+        "max_swing_radians": 0.08082506215055653,
+        "steps": 373
+      }
+    ]
+  }
+}

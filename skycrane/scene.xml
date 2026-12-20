@@ -1,0 +1,24 @@
+<mujoco model="skycrane">
+  <option timestep="0.005" gravity="0 0 -9.81" integrator="implicitfast"/>
+  <worldbody>
+    <geom name="ground" type="plane" size="10 10 .1" rgba=".15 .3 .4 1"/>
+    <body name="platform" mocap="true" pos="0 0 .25">
+      <geom name="deck" type="box" size=".7 .7 .1" rgba=".1 .4 .5 1"/>
+    </body>
+    <body name="drone" pos="0 0 2.5">
+      <freejoint/>
+      <geom name="drone_geom" type="box" size=".22 .22 .07" mass="1.0" rgba=".9 .4 .1 1"/>
+      <body name="pendulum" pos="0 0 -.08">
+        <joint name="swing_x" type="hinge" axis="1 0 0" damping=".04"/>
+        <joint name="swing_y" type="hinge" axis="0 1 0" damping=".04"/>
+        <geom name="cable" type="capsule" fromto="0 0 0 0 0 -.85" size=".012" mass=".02" contype="0" conaffinity="0"/>
+
+      </body>
+    </body>
+    <body name="load" pos="0 0 1.51">
+      <freejoint name="load_free"/>
+      <geom name="payload" type="box" size=".09 .09 .09" mass=".2" rgba="1 .85 .4 1"/>
+    </body>
+  </worldbody>
+  <equality><weld name="payload_link" body1="pendulum" body2="load"/></equality>
+</mujoco>
