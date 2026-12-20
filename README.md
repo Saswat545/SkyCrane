@@ -4,11 +4,11 @@
 
 [![SkyCrane lowering a case onto a moving rescue boat](media/story-poster.jpg)](media/SkyCrane-story.mp4)
 
-[Watch the 70-second project story](media/SkyCrane-story.mp4) · [Watch one full delivery](media/SkyCrane-full-delivery.mp4) · [Read the timed voiceover script](media/voiceover-script.md)
+[Try the live demo](https://saswat545.github.io/SkyCrane/) · [Watch the 70-second project story](media/SkyCrane-story.mp4) · [Watch one full delivery](media/SkyCrane-full-delivery.mp4) · [Read the timed voiceover script](media/voiceover-script.md)
 
 ## Run the browser demo
 
-Install a version of Node.js supported by the Vite version in `package-lock.json`. From a clone of this repository:
+Open the [GitHub Pages demo](https://saswat545.github.io/SkyCrane/) to try it online. To run the demo from a local clone, install a version of Node.js supported by the Vite version in `package-lock.json`, then run:
 
 ```sh
 npm ci
